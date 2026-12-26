@@ -1,0 +1,72 @@
+{
+  "name": "dictamond",
+  "version": "1.0.0",
+  "description": "Dictamond",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.tagelorix.dictamond",
+    "productName": "Dictamond",
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "assets/style.css",
+      "assets/app.js",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.ico"
+    },
+    "mac": {
+      "target": "dmg"
+    },
+    "linux": {
+      "target": "AppImage"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "multiLanguageInstaller": true,
+      "installerLanguages": [
+        "en_US",
+        "ja_JP",
+        "fr_FR",
+        "zh_CN",
+        "zh_TW",
+        "ko_KR",
+        "es_ES",
+        "de_DE",
+        "it_IT"
+      ],
+      "displayLanguageSelector": true,
+      "language": "1033",
+      "differentialPackage": false
+    },
+    "copyright": "Copyright © 2026 TAGeLorix",
+    "compression": "normal",
+    "electronLanguages": [
+      "en",
+      "ja",
+      "fr",
+      "zh-CN",
+      "zh-TW",
+      "ko",
+      "es",
+      "de",
+      "it"
+    ]
+  },
+  "author": "TAGeLorix"
+}

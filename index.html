@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+
+<link rel="icon" href="data:image/png;base64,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" />
+<title>Dictamond</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="shelf-mode view-mode">
+<header>
+  <div class="header-row header-menubar">
+      <div class="menu-wrap">
+        <button class="menu-btn" aria-haspopup="menu" aria-expanded="false">ファイル<span class="caret" aria-hidden="true">▾</span></button>
+        <div class="menu-dropdown" role="menu" hidden>
+          <button id="btnNew" role="menuitem">新規</button>
+          <button id="btnOpen" role="menuitem">ファイルを開く</button>
+          <button id="btnNewHttp" role="menuitem">HTTP辞書を追加</button>
+          <button id="btnOpenOptions" role="menuitem">形式・文字コードを指定して開く</button>
+          <button id="btnPasteText" role="menuitem">テキスト貼り付け</button>
+          <button id="btnBackup" role="menuitem">バックアップ書き出し</button>
+          <button id="btnBackupRestore" role="menuitem">バックアップ復元</button>
+        </div>
+      </div>
+      <div class="menu-wrap">
+        <button class="menu-btn" aria-haspopup="menu" aria-expanded="false">ツール<span class="caret" aria-hidden="true">▾</span></button>
+        <div class="menu-dropdown" role="menu" hidden>
+          <button id="btnCrossSearch" role="menuitem">横断検索</button>
+        </div>
+      </div>
+      <input type="file" id="fileInput" accept=".json,.JSON,.zpdc,.ZPDC,.exdc,.EXDC,.dmdic,.DMDIC,.dic,.DIC,.csv,.CSV,.txt,.TXT,.dwa,.DWA,.mova,.MOVA,.xlsx,.XLSX,.xls,.XLS,.wt,.WT,.zip,.ZIP,.lzh,.LZH,.exe,.EXE,.dct,.DCT,.ifo,.IFO,.idx,.IDX,.dict,.DICT,.syn,.SYN,.dz,.DZ,.gz,.GZ,.xdxf,.XDXF,.dsl,.DSL,.gls,.GLS,.index,.INDEX,.xml,.XML,.lift,.LIFT,.db,.DB,.sfm,.SFM,.ttf,.TTF,.otf,.OTF,.woff,.WOFF,.woff2,.WOFF2,application/json,application/zip" multiple hidden />
+      <input type="file" id="updateFileInput" accept=".json,.JSON,.zpdc,.ZPDC,.exdc,.EXDC,.dmdic,.DMDIC,.dic,.DIC,.csv,.CSV,.txt,.TXT,.dwa,.DWA,.mova,.MOVA,.xlsx,.XLSX,.xls,.XLS,.wt,.WT,.zip,.ZIP,.lzh,.LZH,.exe,.EXE,.dct,.DCT,.ifo,.IFO,.idx,.IDX,.dict,.DICT,.syn,.SYN,.dz,.DZ,.gz,.GZ,.xdxf,.XDXF,.dsl,.DSL,.gls,.GLS,.index,.INDEX,.xml,.XML,.lift,.LIFT,.db,.DB,.sfm,.SFM,.ttf,.TTF,.otf,.OTF,.woff,.WOFF,.woff2,.WOFF2,application/json,application/zip" multiple hidden />
+      
+    <span class="spacer"></span>
+    <div class="menu-wrap align-right">
+      <button class="menu-btn" aria-haspopup="menu" aria-expanded="false">その他<span class="caret" aria-hidden="true">▾</span></button>
+      <div class="menu-dropdown" role="menu" hidden>
+        <button id="btnAppSettings" role="menuitem">設定</button>
+        <button id="btnFormats" role="menuitem">対応形式</button>
+        <button id="btnCredits" role="menuitem">クレジット</button>
+        <button id="btnVersion" role="menuitem">バージョン情報</button>
+      </div>
+    </div>
+  </div>
+  <div class="header-row header-toolbar">
+    <button id="btnShelf" disabled>本棚へ</button>
+    <button id="btnBack" title="戻る（Alt+←）" aria-label="戻る" disabled>←</button>
+    <button id="btnForward" title="進む（Alt+→）" aria-label="進む" disabled>→</button>
+    <button id="btnShelfRefresh" type="button" title="更新する" aria-label="更新する">↻</button>
+  </div>
+  <div class="header-row header-book editor-only">
+    <span id="bookTitle" class="view-only"></span>
+    <input type="text" id="filename" class="edit-only" aria-label="ファイル名" value="dictionary.json" />
+    <span id="dirtyMark" class="edit-only" hidden>● 未保存</span>
+    <span id="stats"></span>
+  </div>
+</header>
+
+<section id="shelfView">
+  <div class="shelf-head">
+    <h1>本棚</h1>
+    <input type="search" id="shelfQuery" placeholder="辞書検索" aria-label="辞書検索" />
+    <select id="shelfSort" aria-label="並び順">
+      <option value="updated-desc">更新 ↓</option>
+      <option value="updated-asc">更新 ↑</option>
+      <option value="created-desc">作成 ↓</option>
+      <option value="created-asc">作成 ↑</option>
+      <option value="name-asc">名前 ↑</option>
+      <option value="name-desc">名前 ↓</option>
+    </select>
+  </div>
+  <div id="shelfNotice" role="status"></div>
+  <div id="shelfGrid"></div>
+  <div id="shelfEmpty" hidden>辞書はまだありません。</div>
+</section>
+
+<section id="crossView" hidden>
+  <div class="cross-page-head">
+    <h1>横断検索</h1>
+  </div>
+  <div class="cross-search">
+    <input type="search" id="crossQuery" placeholder="全辞書を検索" aria-label="全辞書を検索" />
+    <select id="crossTarget" aria-label="横断検索の対象">
+      <option value="all" selected>全部</option><option value="form">見出し</option>
+      <option value="trans">訳語</option><option value="content">内容</option>
+      <option value="tag">タグ</option>
+    </select>
+    <select id="crossMatch" aria-label="横断検索の一致方法">
+      <option value="partial" selected>部分一致</option><option value="prefix">前方一致</option>
+      <option value="suffix">後方一致</option><option value="exact">完全一致</option>
+    </select>
+    <button id="btnCrossAdv">高度な検索</button>
+  </div>
+  <div id="crossAdvBar" class="advbar" hidden></div>
+  <div id="crossResults" aria-live="polite" hidden></div>
+</section>
+
+<section id="httpView" hidden>
+  <div class="http-head">
+    <h1 id="httpTitle"></h1>
+    <span style="flex:1"></span>
+    <button id="btnHttpSettings">設定</button>
+  </div>
+  <div id="httpOrigin"></div>
+  <form class="http-search" id="httpForm">
+    <input type="search" id="httpQuery" placeholder="検索" aria-label="検索" />
+    <button class="primary" id="btnHttpSearch" type="submit">検索</button>
+  </form>
+  <div id="httpStatus" role="status"></div>
+  <div id="httpResult"></div>
+</section>
+
+<div id="editorWrap" hidden>
+<details id="bookExplanation" class="ext-section" hidden>
+<summary><span class="ext-title">説明</span></summary>
+<div class="ext-body" id="bookExplanationBody"></div>
+</details>
+<nav class="tabs" role="tablist">
+  <button role="tab" data-tab="words" aria-selected="true">単語</button>
+  <button role="tab" data-tab="examples" aria-selected="false">例文</button>
+  <button role="tab" data-tab="settings" aria-selected="false">設定</button>
+  <button role="tab" data-tab="check" aria-selected="false">チェック</button>
+</nav>
+
+<main>
+  <section class="tabpage" id="page-words">
+    <div class="tabtoolbar">
+      <button class="primary btn-mode" aria-pressed="false">編集</button>
+      <button class="edit-only btn-undo" title="元に戻す">↩ 戻す</button>
+      <button class="edit-only btn-redo" title="やり直す">↪ やり直す</button>
+      <span style="flex:1"></span>
+      <button id="btnReverse">逆引き</button>
+    </div>
+    <div class="reverse-bar" id="reverseBar" hidden>
+      <button id="btnReverseBack">← 戻る</button>
+      <h2>逆引き</h2>
+    </div>
+    <div class="panes">
+      <div class="listpane">
+        <div class="themebox" id="themeBox" hidden>
+          <div class="themebox-head">
+            <span class="t">テーマ</span>
+            <label class="checkline"><input type="checkbox" id="themeIncludeChildren" checked aria-label="子テーマも含む" />子テーマも含む</label>
+          </div>
+          <div class="themetree" id="themeTree" role="tree" aria-label="テーマ階層"></div>
+        </div>
+        <div class="searchrow">
+          <input type="search" id="wordQuery" placeholder="検索" aria-label="単語検索" />
+          <button id="btnWordAdv">高度な検索</button>
+        </div>
+        <div class="searchrow">
+          <select id="wordTarget" aria-label="検索対象">
+            <option value="all" selected>全部</option><option value="form">見出し</option>
+            <option value="trans">訳語</option>
+            <option value="content">内容</option><option value="tag">タグ</option>
+          </select>
+          <select id="wordMatch" aria-label="一致方法">
+            <option value="partial" selected>部分一致</option><option value="prefix">前方一致</option><option value="suffix">後方一致</option>
+            <option value="exact">完全一致</option>
+          </select>
+          <select id="wordSort" aria-label="並び順">
+            <option value="form-asc">見出し ↑</option><option value="form-desc">見出し ↓</option>
+            <option value="id-asc">ID ↑</option><option value="id-desc">ID ↓</option>
+          </select>
+        </div>
+        <div id="wordAdvBar" class="advbar" hidden></div>
+        <div class="wordlist" id="wordList"></div>
+        <div class="listfoot">
+          <span class="sub" id="wordCount"></span>
+          <span style="flex:1"></span>
+          <button id="btnAddWord" class="small primary edit-only">＋ 単語を追加</button>
+        </div>
+        <div class="pager">
+          <button id="wordPrev" class="small">前へ</button>
+          <input type="number" id="wordPageInput" min="1" value="1" aria-label="ページ番号" />
+          <span class="sub" id="wordPageTotal">/ 1</span>
+          <button id="wordNext" class="small">次へ</button>
+          <select id="wordPageSize" aria-label="1ページの件数">
+            <option value="50">50件</option><option value="100" selected>100件</option><option value="200">200件</option>
+          </select>
+        </div>
+        <div class="kbdhint">↑↓ 移動 ・ Enter 確定 ・ Esc クリア ・ Alt+←→ 履歴</div>
+      </div>
+      <div class="editor" id="wordEditor" tabindex="-1"></div>
+    </div>
+  </section>
+
+  <section class="tabpage" id="page-examples" hidden>
+    <div class="tabtoolbar">
+      <button class="primary btn-mode" aria-pressed="false">編集</button>
+      <button class="edit-only btn-undo" title="元に戻す">↩ 戻す</button>
+      <button class="edit-only btn-redo" title="やり直す">↪ やり直す</button>
+      <span style="flex:1"></span>
+      <button id="btnAddEx" class="primary edit-only">＋ 例文を作成</button>
+    </div>
+    <div class="searchrow ex-searchrow">
+      <input type="search" id="exQuery" placeholder="検索" aria-label="例文検索" />
+      <span class="ex-count" id="exCount"></span>
+      <select id="exTarget" aria-label="検索対象">
+        <option value="both" selected>例文＋訳文</option><option value="sentence">例文</option>
+        <option value="trans">訳文</option><option value="tag">タグ</option>
+        <option value="all">全文</option>
+      </select>
+      <select id="exMatch" aria-label="一致方法">
+        <option value="partial" selected>部分一致</option><option value="prefix">前方一致</option>
+        <option value="suffix">後方一致</option><option value="exact">完全一致</option>
+      </select>
+      <select id="exSort" aria-label="並び順">
+        <option value="id-asc">ID ↑</option><option value="id-desc">ID ↓</option>
+        <option value="sentence-asc">文 ↑</option><option value="sentence-desc">文 ↓</option>
+      </select>
+    </div>
+    <div class="excards" id="exList"></div>
+    <div class="pager">
+      <button id="exPrev" class="small">前へ</button>
+      <input type="number" id="exPageInput" min="1" value="1" aria-label="ページ番号" />
+      <span class="sub" id="exPageTotal">/ 1</span>
+      <button id="exNext" class="small">次へ</button>
+      <select id="exPageSize" aria-label="1ページの件数">
+        <option value="50">50件</option><option value="100" selected>100件</option><option value="200">200件</option>
+      </select>
+    </div>
+  </section>
+
+  <section class="tabpage" id="page-settings" hidden><div id="settingsBody"></div></section>
+  <section class="tabpage" id="page-check" hidden><div id="checkBody"></div></section>
+</main>
+</div>
+
+<div id="overlay"><div class="modal" id="modalBox" role="dialog" aria-modal="true"></div></div>
+<div id="dropHint">ファイルをドロップして本棚に追加</div>
+<div id="toast" role="status"></div>
+
+
+<script src="assets/app.js"></script>
+</body>
+</html>
