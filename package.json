@@ -1,6 +1,6 @@
 {
   "name": "dictamond",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Dictamond",
   "main": "main.js",
   "scripts": {
@@ -54,7 +54,7 @@
       "language": "1033",
       "differentialPackage": false
     },
-    "copyright": "Copyright © 2026 TAGeLorix",
+    "copyright": "Copyright © 2026-2027 TAGeLorix",
     "compression": "normal",
     "electronLanguages": [
       "en",

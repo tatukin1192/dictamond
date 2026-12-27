@@ -11,25 +11,58 @@ function installedDir(exeDir) {
   const { execFileSync } = require('child_process');
   // アンインストール情報のキー名はappIdとは限らない。InstallLocationが
   // 空のこともあるので、UninstallString・DisplayIconの場所も見る
+  // REG_EXPAND_SZの%VAR%は展開し、InstallLocationの引用符は外す
+  function regValueOf(block, name) {
+    const m = block.match(new RegExp(
+      '^[ \\t]*' + name + '[ \\t]+REG_(?:SZ|EXPAND_SZ)[ \\t]+(.*)$', 'mi'));
+    return m ? m[1].trim() : null;
+  }
+  function expandRegEnv(s) {
+    return String(s).replace(/%([^%]+)%/g, function (whole, name) {
+      let v = process.env[name];
+      if (v == null) {
+        for (const key of Object.keys(process.env)) {
+          if (key.toLowerCase() === name.toLowerCase()) { v = process.env[key]; break; }
+        }
+      }
+      return v == null ? whole : v;
+    });
+  }
   function blockMatches(block) {
     if (!/dictamond/i.test(block)) return false;
     const candidates = [];
-    let m = block.match(/InstallLocation\s+REG_SZ\s+(.+)/);
-    if (m && m[1].trim()) candidates.push(m[1].trim());
-    m = block.match(/UninstallString\s+REG_SZ\s+"?([^"\r\n]+\.exe)/i);
-    if (m) candidates.push(path.dirname(m[1].trim()));
-    m = block.match(/DisplayIcon\s+REG_SZ\s+"?([^",\r\n]+\.exe)/i);
-    if (m) candidates.push(path.dirname(m[1].trim()));
+    let loc = regValueOf(block, 'InstallLocation');
+    if (loc) {
+      loc = expandRegEnv(loc.replace(/^"(.*)"$/, '$1').trim());
+      if (loc) candidates.push(loc);
+    }
+    for (const name of ['UninstallString', 'DisplayIcon']) {
+      const v = regValueOf(block, name);
+      if (!v) continue;
+      const m = expandRegEnv(v).match(/"?([^"\r\n,]+\.exe)/i);
+      if (m) candidates.push(path.dirname(m[1].trim()));
+    }
     return candidates.some(function (dir) {
       return path.resolve(dir).toLowerCase() ===
         path.resolve(exeDir).toLowerCase();
     });
   }
-  for (const hive of ['HKCU', 'HKLM']) {
+  // reg.exeはコンソールのOEMコードページ（日本語WindowsではCP932）で
+  // 出力する。UTF-8で読むと日本語パスが文字化けして一致しなくなる
+  function decodeRegOutput(buf) {
+    try { return new TextDecoder('shift_jis').decode(buf); }
+    catch (e) { return buf.toString('utf8'); }
+  }
+  // HKCU・HKLMに加え、全ユーザー／32bitインストーラーの
+  // エントリが入るWOW6432Node側も見る
+  for (const key of [
+    'HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall',
+    'HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall',
+    'HKLM\\Software\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall',
+  ]) {
     try {
-      const out = execFileSync('reg.exe', ['query',
-        hive + '\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall',
-        '/s'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+      const out = decodeRegOutput(execFileSync('reg.exe', ['query',
+        key, '/s'], { maxBuffer: 64 * 1024 * 1024 }));
       let block = '';
       for (const line of out.split(/\r?\n/)) {
         if (/^HKEY_/.test(line)) {

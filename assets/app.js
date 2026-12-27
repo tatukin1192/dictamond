@@ -31157,7 +31157,7 @@ $("btnFormats").addEventListener("click",showFormatsDialog);
 function showCreditsDialog(){
   /* [名前, 説明, 元のURL（公式サイト／仕様ページ。確認できないものはnull）] */
   var rows=[
-    ["Dictamond","ver.1.0.0",null],
+    ["Dictamond","ver.1.0.1",null],
     ["制作","TAGeLorix\n"+
       "各形式は公開仕様を参考にした独自実装で、"+
       "元のソフトウェアのコードは含まない",null],
@@ -31243,7 +31243,7 @@ $("btnCredits").addEventListener("click",showCreditsDialog);
 function showVersionDialog(){
   showModal(function(box){
     box.appendChild(h("h3","","バージョン情報"));
-    box.appendChild(h("p","","Dictamond ver.1.0.0"));
+    box.appendChild(h("p","","Dictamond ver.1.0.1"));
     var btns=h("div","btns");
     btns.appendChild(btn("閉じる","primary",function(){
       closeModal(null);
