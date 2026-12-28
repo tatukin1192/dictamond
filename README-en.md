@@ -14,7 +14,7 @@ You can also import existing dictionaries.
 
 ## Download
 
-<a href="../../releases/latest"><img src="https://img.shields.io/badge/%F0%9F%93%A5Download-green?style=for-the-badge" width="400"></a><br>
+<a href="../../releases/latest"><img src="https://img.shields.io/badge/%F0%9F%93%A5Download-green?style=for-the-badge" alt="Download" width="400"></a><br>
 The exe is the installer, and the zip is the portable version.
 
 ## Installation

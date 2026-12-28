@@ -14,7 +14,7 @@ Dictamondは、スタンドアローンの辞書ビューア/エディタです�
 
 ## ダウンロード
 
-<a href="../../releases/latest"><img src="https://img.shields.io/badge/%F0%9F%93%A5Download-green?style=for-the-badge" width="400"></a><br>
+<a href="../../releases/latest"><img src="https://img.shields.io/badge/%F0%9F%93%A5Download-green?style=for-the-badge" alt="Download" width="400"></a><br>
 exeがインストーラー、zipがポータブル版です。
 
 ## 導入手順
