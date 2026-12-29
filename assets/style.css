@@ -171,7 +171,7 @@ details.ext-section>.ext-body{padding-top:8px;min-width:0}
 .field{margin-bottom:10px;min-width:0}
 .field label{display:block;font-size:13px;color:var(--sub);margin-bottom:3px;font-weight:700;overflow-wrap:anywhere}
 .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
-.block{border:1px solid var(--line);border-radius:var(--radius);padding:10px;margin-bottom:10px;background:var(--panel2);min-width:0}
+.block{border:1px solid var(--line);border-radius:var(--radius);padding:10px;background:var(--panel2);min-width:0}
 .blockhead{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap}
 .blockhead .t{font-weight:700;font-size:13px;color:var(--sub);min-width:0;overflow-wrap:anywhere}
 .sectionbox{border:2px solid var(--line);border-radius:var(--radius);padding:12px;margin-bottom:14px;min-width:0}
@@ -267,7 +267,8 @@ input[type=color]{width:52px;height:34px;padding:2px;border:1px solid var(--line
 .spine-preview{display:inline-block;padding:3px 12px;border-radius:99px;font-size:13px;font-weight:700;color:#ffffff}
 
 /* check tab */
-.issue{border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px;margin-bottom:10px;background:var(--panel2);min-width:0;overflow-wrap:anywhere}
+.issue-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.issue{border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px;background:var(--panel2);min-width:0;overflow-wrap:anywhere}
 .issue h4{margin:0 0 6px;font-size:14px}
 .issue ul{margin:0;padding-left:20px;max-height:260px;overflow:auto}
 .issue li{margin:2px 0;overflow-wrap:anywhere}
@@ -537,7 +538,7 @@ body:not(.shelf-mode) .shelf-only{display:none !important}
 .advbar .t{font-weight:700;color:var(--accent);flex:0 0 auto}
 .advbar .acts{margin-left:auto;display:flex;gap:6px;flex:0 0 auto}
 #crossAdvBar{margin-top:8px}
-.adv-cond{border:1px solid var(--line);border-radius:var(--radius);padding:10px 10px 2px;margin-bottom:10px;background:var(--panel2)}
+.adv-cond{border:1px solid var(--line);border-radius:var(--radius);padding:10px 10px 2px;background:var(--panel2)}
 .adv-cond .row{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-end}
 .adv-cond .field{flex:1 1 120px}
 .adv-cond .del{flex:0 0 auto;margin-bottom:10px}

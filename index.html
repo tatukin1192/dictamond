@@ -54,6 +54,7 @@
     <span id="bookTitle" class="view-only"></span>
     <input type="text" id="filename" class="edit-only" aria-label="ファイル名" value="dictionary.json" />
     <span id="dirtyMark" class="edit-only" hidden>● 未保存</span>
+    <button id="btnSaveBook" class="edit-only" hidden>保存</button>
     <span id="stats"></span>
   </div>
 </header>
@@ -91,6 +92,7 @@
       <option value="partial" selected>部分一致</option><option value="prefix">前方一致</option>
       <option value="suffix">後方一致</option><option value="exact">完全一致</option>
     </select>
+    <label class="checkline"><input type="checkbox" id="crossCase" />大文字と小文字を区別する</label>
     <button id="btnCrossAdv">高度な検索</button>
   </div>
   <div id="crossAdvBar" class="advbar" hidden></div>
@@ -149,6 +151,7 @@
         <div class="searchrow">
           <input type="search" id="wordQuery" placeholder="検索" aria-label="単語検索" />
           <button id="btnWordAdv">高度な検索</button>
+          <label class="checkline"><input type="checkbox" id="wordCase" />大文字と小文字を区別する</label>
         </div>
         <div class="searchrow">
           <select id="wordTarget" aria-label="検索対象">
@@ -198,6 +201,7 @@
     <div class="searchrow ex-searchrow">
       <input type="search" id="exQuery" placeholder="検索" aria-label="例文検索" />
       <span class="ex-count" id="exCount"></span>
+      <label class="checkline"><input type="checkbox" id="exCase" />大文字と小文字を区別する</label>
       <select id="exTarget" aria-label="検索対象">
         <option value="both" selected>例文＋訳文</option><option value="sentence">例文</option>
         <option value="trans">訳文</option><option value="tag">タグ</option>

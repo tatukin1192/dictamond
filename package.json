@@ -1,6 +1,6 @@
 {
   "name": "dictamond",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Dictamond",
   "main": "main.js",
   "scripts": {
@@ -17,6 +17,7 @@
     "files": [
       "main.js",
       "preload.js",
+      "tabs-preload.js",
       "index.html",
       "assets/style.css",
       "assets/app.js",
@@ -52,7 +53,11 @@
       ],
       "displayLanguageSelector": true,
       "language": "1033",
-      "differentialPackage": false
+      "differentialPackage": false,
+      "createDesktopShortcut": false,
+      "include": "build/installer.nsh",
+      "artifactName": "${productName}_Setup_${version}.${ext}",
+      "unicode": true
     },
     "copyright": "Copyright © 2026-2027 TAGeLorix",
     "compression": "normal",
@@ -66,6 +71,33 @@
       "es",
       "de",
       "it"
+    ],
+    "fileAssociations": [
+      {
+        "ext": "dmdic",
+        "name": "Dictamond Dictionary",
+        "description": "Dictamond Dictionary",
+        "role": "Editor"
+      },
+      {
+        "ext": "exdc",
+        "name": "Dictamond Dictionary",
+        "description": "Dictamond Dictionary",
+        "role": "Editor"
+      }
+    ],
+    "portable": {
+      "artifactName": "${productName}_${version}.${ext}"
+    },
+    "extraResources": [
+      {
+        "from": "build/icon.ico",
+        "to": "icon.ico"
+      },
+      {
+        "from": "build/file-icon.ico",
+        "to": "file-icon.ico"
+      }
     ]
   },
   "author": "TAGeLorix"
