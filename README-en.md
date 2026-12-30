@@ -1,8 +1,9 @@
 # Dictamond
 
 [![Release](https://img.shields.io/github/v/release/tatukin1192/dictamond?logo=github&logoColor=white)](../../releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-0078D6?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDUuNSAxMC41IDQuNHY3LjFIM3pNMTIgNC4yIDIxIDN2OC41aC05ek0zIDEzaDcuNXY3LjFMMyAxOXpNMTIgMTNoOXY4LjVsLTktMS4yeiIvPjwvc3ZnPg==)](https://www.microsoft.com/windows)
 [![Electron](https://img.shields.io/badge/Electron-45-47848F?logo=electron&logoColor=white)](https://www.electronjs.org/)
-[![License](https://img.shields.io/badge/license-MIT--0-green?logo=opensourceinitiative&logoColor=white)](https://opensource.org/license/mit-0)
+[![License](https://img.shields.io/badge/license-MIT--0-green?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjgiPjxwYXRoIGQ9Ik0xMiAzdjE4TTggMjFoOE0xMiA2SDVtNyAwaDdNNSA2bC0yLjUgNmEzLjUgMy41IDAgMCAwIDUgMEw1IDZ6bTE0IDBsLTIuNSA2YTMuNSAzLjUgMCAwIDAgNSAwTDE5IDZ6Ii8+PC9zdmc+)](https://opensource.org/license/mit-0)
 
 [日本語](./README.md) | English
 
